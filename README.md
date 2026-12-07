@@ -3,7 +3,7 @@
 | Day | Tutorial | Presenter/s | Materials | Recording|
 |-----|----------|-----------|-----------|------------|
 | Mon 1| Introduction to JupyterHub and Virtual Environments with Pixi  | Eli Holmes, Alex Kerney | [Intro to JupyterHub](https://docs.google.com/presentation/d/1_fQUg_vAZobdbyhM_vgcQYVt_utUk81xbaBl-Wk-YYk) | [youtube](https://www.youtube.com/watch?v=xKD5QRrte_M&t=181s)|
-| Mon 2| AI Assisted Programming  | Eli Holmes | |[youtube link](https://www.youtube.com/watch?v=MNXwHItCSDs) |
+| Mon 2| AI Assisted Programming  | Eli Holmes | |[youtube](https://www.youtube.com/watch?v=MNXwHItCSDs) |
 | Mon 3| Getting started with Git/GitHub | Austen Sorochak | [slides](https://docs.google.com/presentation/d/1o5n8Jajf55KjF3i-7EhNnydWNPh0hhQr), [repo](https://github.com/oceanhackweek/ohw26-intro-activity)| [youtube](https://www.youtube.com/watch?v=seg1VGf67Sc)|
 | Tue 1| Ocean Data Access | Yayla Sezginer | [repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/01-Tue/DataAccess)| [youtube](https://www.youtube.com/watch?v=I-kYi0Esm98)|
 | Tue 2| Introduction to Xarray |  Valentina Staneva, Alex Kerney | [repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/01-Tue/xarray) | [youtube](https://www.youtube.com/watch?v=mMHoGbcCd5g)|
