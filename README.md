@@ -9,7 +9,7 @@
 | Tue 2| Introduction to Xarray |  Valentina Staneva, Alex Kerney | [repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/01-Tue/xarray) | [youtube](https://www.youtube.com/watch?v=mMHoGbcCd5g)|
 | Wed 1| Underwater Machine Vision: Object Detection \& Segmentation | Spencer Bialek| [repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/02-Wed/UnderwaterMachineVision) | [youtube](https://www.youtube.com/watch?v=Ufy0I1oj5uc)|
 | Wed 2| DataVis: Examples in Scientific Data Visualization | Yayla, Julek, Madeleine, Bronwyn|[repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/02-Wed/DataVis) | [youtube](https://www.youtube.com/watch?v=9kohe8NbfNo)|
-| Thu 1| Open Science and Reproducible Workflows | Andy Teucher | [repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/03-Thr/open-science)| |
+| Thu 1| Open Science and Reproducible Workflows | Andy Teucher | [slides](https://github.com/oceanhackweek/ohw-tutorials/blob/OHW26/03-Thr/open-science/reproducible-workflows.pdf), [repo](https://github.com/oceanhackweek/ohw-tutorials/tree/OHW26/03-Thr/open-science)| |
 
 
 
